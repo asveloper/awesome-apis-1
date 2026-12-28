@@ -49,6 +49,7 @@ Model Context Protocol (MCP) servers let compatible AI clients call tools expose
 | [Silicon Floor](https://siliconfloor.com/docs/mcp) | Explore AI and semiconductor stock ownership and insider sales through SEC filings | No | `HTTP` | [Anthropic](https://claude.ai/directory/silicon-floor) · [Glama](https://glama.ai/mcp/connectors/com.siliconfloor/silicon-floor) |
 | [Twinbay](https://docs.twinbay.ai/mcp-server) | Build persistent API mock services, inspect request logs, and assess agent runs | `OAuth` | `HTTP` | – |
 | [Vuntum](https://github.com/RAAAAAGEEEEE/vuntum-mcp) | Browse dated, sourced details on consumer robots and physical AI, including specs and prices | No | `HTTP` | [Glama](https://glama.ai/mcp/servers/RAAAAAGEEEEE/vuntum-mcp) |
+| [Sofia](https://docs.sofia-post.com/en/developers/mcp) | Draft and schedule social posts and read post statistics | `OAuth` | `HTTP` | [Client setup](https://docs.sofia-post.com/en/developers/mcp-clients) |
 
 ## Keep this directory useful
 
