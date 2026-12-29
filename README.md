@@ -4,6 +4,8 @@
 
 <div align="center">
 
+<p>Sponsored by:</p>
+
 <a href="https://hacking-python.vercel.app/">
   <img src="assets/hacking-python-banner.png" alt="Hacking Python" width="600" />
 </a>
