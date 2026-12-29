@@ -10,7 +10,7 @@
 
 <p>Structured chapterwise notes, practical lab assignments, exam revision capsules, and a live browser Python editor—brought together in one fast, distraction-free workspace.</p>
 
-<p><strong>Featured:</strong> <a href="https://hacking-python.vercel.app/">Hacking Python</a></p>
+<p><strong>Featured:</strong> Chapterwise Notes (CS &amp; IP) · AI Notes &amp; Projects · Assignments &amp; Quizzes · Revision Capsules · Python Editor · Programs &amp; Projects · Coding Games</p>
 
 </div>
 
