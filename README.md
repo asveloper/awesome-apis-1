@@ -2,6 +2,20 @@
 
 ![Awesome APIs mark](assets/awesome-apis.svg)
 
+<div align="center">
+
+<p>Sponsored by:</p>
+
+<a href="https://hacking-python.vercel.app/">
+  <img src="assets/hacking-python-banner.png" alt="Hacking Python" width="600" />
+</a>
+
+<p>Structured chapterwise notes, practical lab assignments, exam revision capsules, and a live browser Python editor—brought together in one fast, distraction-free workspace.</p>
+
+<p><strong>Featured:</strong> <a href="https://hacking-python.vercel.app/?page=chapterwise-notes">Chapterwise Notes (CS &amp; IP)</a> · <a href="https://hacking-python.vercel.app/?page=artificial-intelligence">AI Notes &amp; Projects</a> · <a href="https://hacking-python.vercel.app/?page=assignments-quizzes">Assignments &amp; Quizzes</a> · <a href="https://hacking-python.vercel.app/?page=revision-capsules">Revision Capsules</a> · <a href="https://hacking-python.vercel.app/?page=python-editor">Python Editor</a> · <a href="https://hacking-python.vercel.app/?page=programs-projects">Programs &amp; Projects</a> · <a href="https://hacking-python.vercel.app/?page=coding-games">Coding Games</a></p>
+
+</div>
+
 > Find an API. Check the details. Start building.
 
 A practical map of public APIs for people who like to explore their options before writing code. Browse by topic, compare access details, and follow provider links when something fits your project.
@@ -19,10 +33,6 @@ Start from the index, choose a topic, and open the provider's documentation befo
 ## Before you use an API
 
 Check current documentation, rate limits, pricing, and terms. Keep private API keys on a server instead of exposing them in browser code. For production or sensitive projects, review the provider's security and data-handling practices directly.
-
-## About this collection
-
-The original directory data and some maintenance tools were adapted from the [Public APIs project](https://github.com/public-apis/public-apis), distributed under the MIT license. The license notice remains in [LICENSE](LICENSE). The name, artwork, project guidance, and maintenance notes in this repository are maintained separately. This project is not affiliated with the upstream maintainers or any listed provider.
 
 ## Corrections and additions
 
