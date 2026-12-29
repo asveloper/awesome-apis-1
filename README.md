@@ -34,10 +34,6 @@ Start from the index, choose a topic, and open the provider's documentation befo
 
 Check current documentation, rate limits, pricing, and terms. Keep private API keys on a server instead of exposing them in browser code. For production or sensitive projects, review the provider's security and data-handling practices directly.
 
-## About this collection
-
-The original directory data and some maintenance tools were adapted from the [Public APIs project](https://github.com/public-apis/public-apis), distributed under the MIT license. The license notice remains in [LICENSE](LICENSE). The name, artwork, project guidance, and maintenance notes in this repository are maintained separately. This project is not affiliated with the upstream maintainers or any listed provider.
-
 ## Corrections and additions
 
 Found a dead link, stale access detail, or a useful API missing from the list? [Open an issue](https://github.com/msxfury/awesome-apis/issues) with the provider's documentation. For a concrete entry or correction, [send a pull request](https://github.com/msxfury/awesome-apis/pulls).
