@@ -951,6 +951,7 @@ API | Description | Auth | HTTPS | CORS |
 |:---|:---|:---|:---|:---|
 | [Eventbrite](https://www.eventbrite.com/platform/api/) | Find events | `OAuth` | Yes | Unknown |
 | [FindLocal](https://findlocal.community/docs) | Hyper-local US events: concerts, trivia, open mics, readings, storytimes | `apiKey` | Yes | Yes |
+| [Korea Public Events](https://maldives7700-commits.github.io/openapi.json) | Daily-updated list and keyless JSON API of Korean public institution giveaway events and deadlines | No | Yes | Yes |
 | [SeatGeek](https://platform.seatgeek.com/) | Find events, venues and performers | `apiKey` | Yes | Unknown |
 | [Ticketmaster](http://developer.ticketmaster.com/products-and-docs/apis/getting-started/) | Find events, attractions, or venues | `apiKey` | Yes | Unknown |
 
