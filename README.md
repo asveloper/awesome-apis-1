@@ -61,6 +61,7 @@ Model Context Protocol (MCP) servers let compatible AI clients call tools expose
 | [Vuntum](https://github.com/RAAAAAGEEEEE/vuntum-mcp) | Browse dated, sourced details on consumer robots and physical AI, including specs and prices | No | `HTTP` | [Glama](https://glama.ai/mcp/servers/RAAAAAGEEEEE/vuntum-mcp) |
 | [Sofia](https://docs.sofia-post.com/en/developers/mcp) | Draft and schedule social posts and read post statistics | `OAuth` | `HTTP` | [Client setup](https://docs.sofia-post.com/en/developers/mcp-clients) |
 | [Peeve](https://docs.peeve.ai/mcp/overview) | Answer hand-offs, look up customers, and manage support work (14-day free trial; then paid) | `OAuth` | `HTTP` | [Setup](https://docs.peeve.ai/mcp/connect) |
+| [Gradually AI Benchmarks](https://mcp.gradually.ai/) | Compare up to five language models by Gradually Meta-Score, overall or for tasks such as coding | No | `HTTP` | [Glama](https://glama.ai/mcp/connectors/ai.gradually.mcp/benchmarks) |
 
 ## Keep this directory useful
 
