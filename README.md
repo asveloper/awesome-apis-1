@@ -60,6 +60,7 @@ Model Context Protocol (MCP) servers let compatible AI clients call tools expose
 | [Twinbay](https://docs.twinbay.ai/mcp-server) | Build persistent API mock services, inspect request logs, and assess agent runs | `OAuth` | `HTTP` | – |
 | [Vuntum](https://github.com/RAAAAAGEEEEE/vuntum-mcp) | Browse dated, sourced details on consumer robots and physical AI, including specs and prices | No | `HTTP` | [Glama](https://glama.ai/mcp/servers/RAAAAAGEEEEE/vuntum-mcp) |
 | [Sofia](https://docs.sofia-post.com/en/developers/mcp) | Draft and schedule social posts and read post statistics | `OAuth` | `HTTP` | [Client setup](https://docs.sofia-post.com/en/developers/mcp-clients) |
+| [Peeve](https://docs.peeve.ai/mcp/overview) | Answer hand-offs, look up customers, and manage support work (14-day free trial; then paid) | `OAuth` | `HTTP` | [Setup](https://docs.peeve.ai/mcp/connect) |
 
 ## Keep this directory useful
 
